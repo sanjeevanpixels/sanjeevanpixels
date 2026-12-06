@@ -1,351 +1,300 @@
-<!-- =========================================================
+<!-- =====================================================
      SANJEEVAN — GITHUB PROFILE README
-     Replace the placeholder social/portfolio links below.
-     Current GitHub username: sanjeevan200
-     ========================================================= -->
+     GitHub: sanjeevan200
+     ===================================================== -->
 
-<!-- ===================== ANIMATED HEADER ===================== -->
+<!-- HEADER -->
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:22D3EE&height=230&section=header&text=Sanjeevan%20Pixels&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Product%20Designer%20%7C%20UI%2FUX%20Designer&descAlignY=58&descSize=18&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:22D3EE&height=230&section=header&text=Sanjeevan%20Pixels&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Associate%20UI%2FUX%20Designer%20%7C%20Product%20Designer&descAlignY=58&descSize=17&animation=fadeIn"
     width="100%"
-    alt="Sanjeevan Pixels"
+    alt="Sanjeevan Pixels header"
   />
 </p>
 
-<!-- ===================== TYPING INTRO ===================== -->
+<!-- TYPING INTRO -->
 
 <p align="center">
-  <a href="https://github.com/sanjeevan200">
-    <img
-      src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=8B5CF6&background=00000000&center=true&vCenter=true&width=760&height=55&lines=Product+Designer;UI%2FUX+Designer;Designing+B2C+%26+SaaS+Products;Exploring+AI+Product+Design;Design+%E2%86%92+Prototype+%E2%86%92+Code"
-      alt="Typing introduction"
-    />
-  </a>
+  <img
+    src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=760&height=55&lines=Associate+UI%2FUX+Designer;Product+Design+Enthusiast;Designing+Meaningful+Digital+Experiences;Exploring+AI+Product+Design;Design+%E2%86%92+Prototype+%E2%86%92+Build"
+    alt="Animated introduction"
+  />
 </p>
 
 <p align="center">
   <em>Designing thoughtful experiences. Building functional products.</em>
 </p>
 
-<br>
+<br/>
 
-<!-- ===================== SOCIAL LINKS ===================== -->
+<!-- SOCIAL LINKS -->
 
 <p align="center">
-
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
-    <img
-      src="https://img.shields.io/badge/LinkedIn-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"
-      alt="LinkedIn"
-    />
+  <a href="https://github.com/sanjeevan200">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-
-  <a href="https://YOUR_PORTFOLIO_URL">
-    <img
-      src="https://img.shields.io/badge/Portfolio-22D3EE?style=for-the-badge&logo=figma&logoColor=white"
-      alt="Portfolio"
-    />
+  <a href="https://github.com/sanjeevan200?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
   </a>
-
-  <a href="mailto:YOUR_EMAIL">
-    <img
-      src="https://img.shields.io/badge/Email-EC4899?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
-  </a>
-
-    
-<img
-src="https://komarev.com/ghpvc/?username=sanjeevan200&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS"
-alt="Profile Views"
-/>
-
+  <img src="https://komarev.com/ghpvc/?username=sanjeevan200&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
-<br>
+<br/>
 
-<!-- ===================== ABOUT ===================== -->
+<!-- ABOUT -->
 
 ## 👋 About Me
 
-I'm a **Product Designer & UI/UX Designer** focused on creating intuitive, useful, and visually refined digital products.
+I'm an **Associate UI/UX Designer** passionate about creating intuitive, accessible, and visually refined digital experiences.
 
-My work sits at the intersection of **design, technology, and product thinking** — from understanding user problems and designing interfaces to prototyping, testing, and turning ideas into functional products.
+I enjoy working at the intersection of **design, technology, and product thinking** — transforming ideas into meaningful digital products through research, thoughtful interfaces, prototyping, and development.
 
-* 🎨 Product & UI/UX Design
-* 🔍 UX Research & User-Centered Design
-* 🧩 Design Systems & Component Design
-* 📱 B2C & SaaS Product Experiences
-* 🤖 AI Product Design & AI Workflows
-* 💻 Design-to-Code & Frontend Development
-* ✨ Typography, Layout, Interaction & Motion
-* 🚀 From idea → wireframe → prototype → product
+My interests include:
 
-<br>
+- 🎨 Product Design & UI/UX Design
+- 🔍 UX Research & User-Centered Design
+- 🧩 Design Systems & Component Libraries
+- 📱 Web & Mobile Application Experiences
+- 🤖 AI-Powered Product Experiences
+- 💻 Design-to-Code & Frontend Development
+- ✨ Interaction Design, Typography & Visual Design
 
-<!-- ===================== DESIGN PHILOSOPHY ===================== -->
+<br/>
 
-## 🧠 Design Philosophy
+<!-- DESIGN PHILOSOPHY -->
 
-> **Good design is not only about how a product looks — it's about how clearly it solves a problem.**
+## 🧠 My Design Philosophy
 
-I focus on creating experiences that are:
+> Good design is not just about how a product looks. It's about how effectively it solves a problem.
 
-| Principle            | Focus                                     |
-| -------------------- | ----------------------------------------- |
-| 🎯 **Purposeful**    | Every element has a reason                |
-| 👤 **User-centered** | Designed around real user needs           |
-| 🧩 **Consistent**    | Reusable systems and patterns             |
-| ⚡ **Simple**         | Reduce unnecessary complexity             |
-| 💻 **Buildable**     | Designed with implementation in mind      |
-| ✨ **Delightful**     | Small details that improve the experience |
+| Principle | My Focus |
+|:---|:---|
+| 🎯 Purposeful | Every design decision has a reason. |
+| 👤 User-Centered | Understanding real user needs. |
+| 🧩 Consistent | Building reusable design patterns. |
+| ⚡ Simple | Reducing unnecessary complexity. |
+| 💻 Functional | Designing with implementation in mind. |
+| ✨ Delightful | Creating meaningful interactions. |
 
-<br>
+<br/>
 
-<!-- ===================== WHAT I DO ===================== -->
+<!-- WHAT I DO -->
 
 ## 🛠️ What I Do
 
-### 🎨 Product Design
+### 🎨 Product & UI/UX Design
 
-* Product discovery
-* UX research
-* User flows
-* Wireframing
-* Prototyping
-* UI design
-* Design systems
-* Interaction design
+- Product Discovery
+- UX Research
+- User Flows & Information Architecture
+- Wireframing
+- UI Design
+- Interactive Prototyping
+- Design Systems
+- Responsive Design
+- Interaction Design
 
 ### 🤖 AI Product Design
 
-* AI-powered product experiences
-* AI workflow design
-* Conversational interfaces
-* Human-AI interaction
-* AI feature UX
-* Prompt-driven workflows
+- AI-Powered User Experiences
+- Conversational Interfaces
+- Human-AI Interaction
+- AI Feature UX
+- AI Workflow Design
 
 ### 💻 Development
 
-* Frontend development
-* Flutter application development
-* REST API integration
-* Firebase
-* SQLite
-* Design-to-code implementation
+- Frontend Development
+- React Development
+- Flutter Application Development
+- REST API Integration
+- Firebase
+- SQLite
 
-<br>
+<br/>
 
-<!-- ===================== TOOLS ===================== -->
+<!-- TECH STACK -->
 
-## 🧰 Design & Development Stack
+## 🧰 Tools & Technologies
 
-### 🎨 Design
+### 🎨 Design Tools
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=figma,xd,ai,ps" />
-
+  <img src="https://skillicons.dev/icons?i=figma,xd,ai,ps" alt="Design tools"/>
 </p>
 
 ### 💻 Development
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,react,typescript,javascript,python,tailwind" />
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,flutter,dart,python" alt="Development technologies"/>
 </p>
 
-### ☁️ Backend & Data
+### ☁️ Backend & Version Control
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=firebase,sqlite,git,github" />
-
+  <img src="https://skillicons.dev/icons?i=firebase,sqlite,git,github" alt="Backend and development tools"/>
 </p>
 
-<br>
+<br/>
 
-<!-- ===================== DESIGN + CODE ===================== -->
+<!-- DESIGN PROCESS -->
 
-## 🎨 Design × 💻 Code
+## 🎨 Design × 💻 Development
 
 <p align="center">
+  <strong>Turning user problems into meaningful digital experiences.</strong>
+</p>
 
 ```text
        USER PROBLEM
             ↓
-       UX RESEARCH
+        UX RESEARCH
             ↓
-      USER FLOW
+        USER FLOWS
             ↓
-       WIREFRAMES
+        WIREFRAMES
             ↓
-       UI DESIGN
+         UI DESIGN
             ↓
-      PROTOTYPING
+       PROTOTYPING
             ↓
-      DESIGN SYSTEM
+       DESIGN SYSTEM
             ↓
-     DEVELOPMENT
+       DEVELOPMENT
             ↓
-      TEST & ITERATE
+       TEST & ITERATE
             ↓
-       🚀 SHIP
+          🚀 SHIP
 ```
 
-</p>
+<br/>
 
-<br>
+<!-- PROJECTS -->
 
-<!-- ===================== FEATURED WORK ===================== -->
+## 🚀 Projects & Experiments
 
-## 🚀 Featured Projects
+I enjoy exploring new ideas, building digital experiences, and experimenting with design and development.
 
 <p align="center">
+  <a href="https://github.com/sanjeevan200?tab=repositories">
+    <img
+      src="https://img.shields.io/badge/Explore%20My%20Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white"
+      alt="Explore projects"
+    />
+  </a>
+</p>
 
-<a href="https://github.com/sanjeevan200">
+<br/>
+
+<!-- GITHUB STATS -->
+
+## 📊 GitHub Statistics
+
+<p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/pin/?username=sanjeevan200&repo=YOUR_PROJECT_1&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=22D3EE"
+    src="https://github-readme-stats.vercel.app/api?username=sanjeevan200&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=8B5CF6&icon_color=22D3EE&text_color=E5E7EB"
+    height="165"
+    alt="GitHub statistics"
   />
-</a>
-
-<a href="https://github.com/sanjeevan200">
   <img
-    src="https://github-readme-stats.vercel.app/api/pin/?username=sanjeevan200&repo=YOUR_PROJECT_2&theme=transparent&hide_border=true&title_color=8B5CF6&icon_color=22D3EE"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjeevan200&layout=compact&hide_border=true&bg_color=00000000&title_color=8B5CF6&text_color=E5E7EB"
+    height="165"
+    alt="Most used programming languages"
   />
-</a>
-
-</p>
-
-<br>
-
-<!-- ===================== GITHUB STATS ===================== -->
-
-## 📊 GitHub Activity
-
-<p align="center">
-
-<img
-src="https://github-readme-stats.vercel.app/api?username=sanjeevan200&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B5CF6&icon_color=22D3EE&text_color=E5E7EB&include_all_commits=true"
-width="49%"
-alt="Sanjeevan GitHub Stats"
-/>
-
-<img
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjeevan200&layout=compact&hide_border=true&bg_color=00000000&title_color=8B5CF6&text_color=E5E7EB"
-width="49%"
-alt="Top Languages"
-/>
-
 </p>
 
 <p align="center">
-
-<img
-src="https://streak-stats.demolab.com?user=sanjeevan200&hide_border=true&background=00000000&stroke=8B5CF6&ring=8B5CF6&fire=EC4899&currStreakLabel=22D3EE&sideLabels=E5E7EB&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=94A3B8"
-width="65%"
-alt="GitHub Contribution Streak"
-/>
-
+  <img
+    src="https://streak-stats.demolab.com?user=sanjeevan200&hide_border=true&background=00000000&stroke=8B5CF6&ring=8B5CF6&fire=EC4899&currStreakLabel=22D3EE&sideLabels=E5E7EB&currStreakNum=E5E7EB&sideNums=E5E7EB&dates=94A3B8"
+    width="65%"
+    alt="GitHub contribution streak"
+  />
 </p>
 
-<br>
+<br/>
 
-<!-- ===================== CONTRIBUTION SNAKE ===================== -->
+<!-- CONTRIBUTION SNAKE -->
 
 ## 🐍 Contribution Activity
 
 <p align="center">
-
-<img
-src="https://raw.githubusercontent.com/sanjeevan200/sanjeevan200/output/github-contribution-grid-snake-dark.svg"
-width="100%"
-alt="GitHub Contribution Snake"
-/>
-
+  <img
+    src="https://raw.githubusercontent.com/sanjeevan200/sanjeevan200/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="GitHub contribution animation"
+  />
 </p>
 
-<br>
+<br/>
 
-<!-- ===================== 3D CONTRIBUTIONS ===================== -->
+<!-- 3D CONTRIBUTIONS -->
 
 ## 🧊 Contribution Graph
 
 <p align="center">
-
-<img
-src="https://raw.githubusercontent.com/sanjeevan200/sanjeevan200/main/profile-3d-contrib/profile-night-rainbow.svg"
-width="100%"
-alt="3D Contribution Graph"
-/>
-
+  <img
+    src="https://raw.githubusercontent.com/sanjeevan200/sanjeevan200/main/profile-3d-contrib/profile-night-rainbow.svg"
+    width="100%"
+    alt="3D GitHub contribution graph"
+  />
 </p>
 
-<br>
+<br/>
 
-<!-- ===================== CURRENTLY ===================== -->
+<!-- CURRENTLY EXPLORING -->
 
 ## 🌱 Currently Exploring
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Product%20Design-8B5CF6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/AI%20UX-22D3EE?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Design%20Systems-EC4899?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-
+  <img src="https://img.shields.io/badge/Product%20Design-8B5CF6?style=for-the-badge" alt="Product Design"/>
+  <img src="https://img.shields.io/badge/AI%20UX-22D3EE?style=for-the-badge" alt="AI UX"/>
+  <img src="https://img.shields.io/badge/Design%20Systems-EC4899?style=for-the-badge" alt="Design Systems"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
 </p>
 
-<br>
+<br/>
 
-<!-- ===================== DESIGN APPROACH ===================== -->
+<!-- APPROACH -->
 
 ## ✦ My Approach
 
 <p align="center">
-
-**Research** → **Define** → **Explore** → **Design** → **Prototype** → **Test** → **Build** → **Iterate**
-
+  <strong>
+    Research → Define → Explore → Design → Prototype → Test → Build → Iterate
+  </strong>
 </p>
 
-<br>
+<br/>
 
-<!-- ===================== CONTACT ===================== -->
+<!-- CONTACT -->
 
 ## 🤝 Let's Connect
 
-I'm interested in collaborating on meaningful **digital products, SaaS platforms, AI experiences, and UI/UX projects**.
+I'm always interested in learning, exchanging ideas, and collaborating on meaningful digital experiences.
 
 <p align="center">
-
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
-  <img src="https://img.shields.io/badge/Let's%20Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://YOUR_PORTFOLIO_URL">
-  <img src="https://img.shields.io/badge/View%20Portfolio-22D3EE?style=for-the-badge&logo=figma&logoColor=white" />
-</a>
-
+  <a href="https://github.com/sanjeevan200">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://github.com/sanjeevan200?tab=repositories">
+    <img src="https://img.shields.io/badge/My%20Work-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="My work"/>
+  </a>
 </p>
 
-<br>
+<br/>
 
-<!-- ===================== FOOTER ===================== -->
+<!-- FOOTER -->
 
 <p align="center">
-
-<img
-src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:8B5CF6&height=120&section=footer&animation=fadeIn"
-width="100%"
-alt="Footer"
-/>
-
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,100:8B5CF6&height=120&section=footer"
+    width="100%"
+    alt="Footer"
+  />
 </p>
 
 <p align="center">
-  <b>Design with purpose. Build with intention. 🚀</b>
+  <strong>Design with purpose. Build with intention. 🚀</strong>
 </p>
